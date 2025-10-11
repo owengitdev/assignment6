@@ -1,0 +1,15 @@
+How did recursive insertion work?
+recursive insertion is a programming technique that does the job of calling a function within
+the project to called itself in order to insert an element within the data structure like for
+example like an array and binary search tree. How it works in the tree. builder python code is like
+having a binary tree filled with Employee Names and a binary tree that represents a team structure.
+
+What challenges did you face when finding the right spot for a new employee?
+The main challenge that I've faced while finding the right spot for a new employee is to trying to get the
+code to be correct as possible so it'll help me figure where I can put the correct spot for the new employee to part
+of the team. It was very difficult of me trying to maintain the code since I've attempted to get the code to print
+exactly as I've imagined. It was very hard but at least, I'm learning it regardless if it was perfect or not.
+
+When might trees be preferable to other data structures in real-world systems?
+The trees can be easily preferable for other data structures in the real-world systems in today's year (2025) is probably
+right now or maybe a few years later since it may take some time to get any tree can be option for any data structures.
