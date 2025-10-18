@@ -89,11 +89,6 @@ print(company_directory.root)
 
 
 
-
-
-
-
-
 # CLI functionality
 def company_directory():
     tree = TeamTree()
